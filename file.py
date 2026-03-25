@@ -1,4 +1,4 @@
-# 23-03-2026
+
 # imports
 import streamlit as st
 import time
@@ -54,7 +54,7 @@ st.time_input("select a time")
 st.color_picker("select a color")
 st.file_uploader("select folder")
 
-# 24-03-2026
+
 # Data + Math
 st.write([1,2,3])
 st.latex(r"E = mc^2")
@@ -124,7 +124,6 @@ st.line_chart(data)
 st.subheader("Area Chart")
 st.area_chart(data)
 
-# 25-03-2026
 # Tabs
 tab1, tab2, tab3= st.tabs(["Tab 1", "Tab 2", "Tab 3"])
 with tab1:
